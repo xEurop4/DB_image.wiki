@@ -6,3 +6,6 @@ index 16b7935..e48c230 100644
  Welcome to the SampleWiki wiki!  
 +  
 +Hello World!!!  
+
+
+[Next Page](Hoge)
